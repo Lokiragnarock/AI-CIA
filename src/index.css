@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-sans: 'Rajdhani', sans-serif;
+  --font-display: 'Orbitron', sans-serif;
+
+  --color-hive-bg: #080C0F;
+  --color-hive-bg-lighter: #0A1015;
+  --color-hive-grid: #0D2229;
+  --color-hive-green: #00FF88;
+  --color-hive-green-dim: #00FF8833;
+  --color-hive-amber: #FFAA00;
+  --color-hive-amber-dim: #FFAA0033;
+  --color-hive-red: #FF3B3B;
+  --color-hive-blue: #00AAFF;
+  --color-hive-blue-dim: #00AAFF22;
+  --color-hive-purple: #AA55FF;
+  --color-hive-gold: #FFD700;
+  --color-hive-text: #E8EEF2;
+  --color-hive-text-dim: #7A9AAA;
+  --color-hive-panel: #0C1318;
+  --color-hive-panel-border: #1A2F3A;
+}
+
+body {
+  background-color: var(--color-hive-bg);
+  color: var(--color-hive-text);
+  font-family: var(--font-mono);
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-hive-bg); }
+::-webkit-scrollbar-thumb { background: var(--color-hive-grid); border-radius: 3px; }
+
+html { scroll-behavior: smooth; }
+
+.scanline-bg {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,255,136,0.015) 2px,
+    rgba(0,255,136,0.015) 4px
+  );
+}

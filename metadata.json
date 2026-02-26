@@ -1,0 +1,5 @@
+{
+  "name": "HIVE — Autonomous Drone Swarm",
+  "description": "A technical dashboard and simulation for an autonomous drone swarm defense system.",
+  "requestFramePermissions": []
+}
